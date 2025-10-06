@@ -1,4 +1,4 @@
-# Android device tree for Android Full Android on Emulator (holiday)
+# Android device tree for HTC Raider 4G (also known as Vivid or Velocity 4G) (codename: `holiday`)
 
 ```
 #

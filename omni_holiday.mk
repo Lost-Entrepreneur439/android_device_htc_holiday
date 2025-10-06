@@ -16,11 +16,11 @@ $(call inherit-product, device/htc/holiday/device.mk)
 
 PRODUCT_DEVICE := holiday
 PRODUCT_NAME := omni_holiday
-PRODUCT_BRAND := Android
-PRODUCT_MODEL := Full Android on Emulator
+PRODUCT_BRAND := HTC
+PRODUCT_MODEL := Raider 4G
 PRODUCT_MANUFACTURER := htc
 
-PRODUCT_GMS_CLIENTID_BASE := android-unknown
+PRODUCT_GMS_CLIENTID_BASE := android-htc
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
     PRIVATE_BUILD_DESC="full_holiday-eng 2.3.7 GINGERBREAD eng.dees_troy.20130912.234804 test-keys"
