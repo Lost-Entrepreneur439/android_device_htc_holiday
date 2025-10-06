@@ -37,7 +37,7 @@ BOARD_MKBOOTIMG_ARGS += --ramdisk_offset $(BOARD_RAMDISK_OFFSET)
 BOARD_MKBOOTIMG_ARGS += --tags_offset $(BOARD_KERNEL_TAGS_OFFSET)
 BOARD_KERNEL_IMAGE_NAME := Image
 TARGET_KERNEL_CONFIG := holiday_defconfig
-TARGET_KERNEL_SOURCE := kernel/unknown/holiday
+TARGET_KERNEL_SOURCE := kernel/htc/holiday
 
 # Kernel - prebuilt
 TARGET_FORCE_PREBUILT_KERNEL := true
