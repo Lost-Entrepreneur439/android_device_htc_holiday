@@ -1,6 +1,6 @@
 #
-# Copyright (C) 2025 The Android Open Source Project
-# Copyright (C) 2025 SebaUbuntu's TWRP device tree generator
+# Copyright (C) 2026 The Android Open Source Project
+# Copyright (C) 2026 SebaUbuntu's TWRP device tree generator
 #
 # SPDX-License-Identifier: Apache-2.0
 #
@@ -16,13 +16,13 @@ $(call inherit-product, device/htc/holiday/device.mk)
 
 PRODUCT_DEVICE := holiday
 PRODUCT_NAME := omni_holiday
-PRODUCT_BRAND := HTC
-PRODUCT_MODEL := Raider 4G
+PRODUCT_BRAND := htc
+PRODUCT_MODEL := HTC Raider 4G
 PRODUCT_MANUFACTURER := htc
 
-PRODUCT_GMS_CLIENTID_BASE := android-htc
+PRODUCT_GMS_CLIENTID_BASE := android-google
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    PRIVATE_BUILD_DESC="full_holiday-eng 2.3.7 GINGERBREAD eng.dees_troy.20130912.234804 test-keys"
+    PRIVATE_BUILD_DESC="lineage_holiday-userdebug 7.1.2 NJH47F e446625bce release-keys"
 
-BUILD_FINGERPRINT := Android/full_holiday/holiday:2.3.7/GINGERBREAD/eng.dees_troy.20130912.234804:eng/test-keys
+BUILD_FINGERPRINT := htc/lineage_holiday/holiday:7.1.2/NJH47F/e446625bce:userdebug/release-keys
